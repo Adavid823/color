@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-The RGB Color Game is an interactive web-based application designed to help users develop their understanding of RGB (Red, Green, Blue) color values and how they combine to create different colors. The game presents players with an RGB color code and challenges them to identify the corresponding color from a selection of colored squares.
+The RGB Color Game is an interactive web-based application designed to help users develop their understanding of RGB (Red, Green, Blue) color values and how they combine to create different colors. The game presents players with an RGB color code and challenges them to identify the corresponding color from a selection of colored squares. https://adavid823.github.io/color/
 
 ## Purpose and Objectives
 
